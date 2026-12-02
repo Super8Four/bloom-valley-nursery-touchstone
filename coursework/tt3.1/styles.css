@@ -1,0 +1,600 @@
+:root {
+  --canopy-green: #014038;
+  --meadow-mist: #96baa0;
+  --sky-bloom: #bdd4da;
+  --sunlit-petal: #f0c06d;
+  --cloudy-gray: #f7f7f7;
+  --text-green: #00231c;
+  --page-width: 74rem;
+}
+
+@font-face {
+  font-family: Comfortaa;
+  src: url("fonts/comfortaa-latin.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--cloudy-gray);
+  color: var(--text-green);
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 1.875rem;
+}
+
+h2, h3 {
+  margin: 0 0 0.8rem;
+  font-size: 1.5625rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--canopy-green);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button, .button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.3rem;
+  background: var(--sunlit-petal);
+  color: var(--text-green);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover, .button-link:hover {
+  background: var(--meadow-mist);
+}
+
+button:disabled {
+  background: var(--sky-bloom);
+  cursor: default;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  top: -6rem;
+  left: 1rem;
+  z-index: 10;
+  padding: 0.75rem;
+  background: var(--sunlit-petal);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.site-header, main, .footer-content {
+  width: min(100% - 3rem, var(--page-width));
+  margin-inline: auto;
+}
+
+.site-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 2px solid var(--canopy-green);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: fit-content;
+  font-family: Arial, sans-serif;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 3rem;
+  height: auto;
+  flex-shrink: 0;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.25rem;
+}
+
+nav a[aria-current="page"] {
+  background: var(--meadow-mist);
+  font-weight: 700;
+  text-decoration-thickness: 0.12em;
+}
+
+.page-title {
+  grid-column: 1 / -1;
+  margin: 0.75rem 0 0;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+main {
+  flex: 1;
+  padding-block: 2rem;
+}
+
+section {
+  min-width: 0;
+}
+
+.subtitle {
+  font-family: Comfortaa, Arial, sans-serif;
+  font-size: 0.9375rem;
+}
+
+.home-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+#welcome-title {
+  max-width: 22ch;
+}
+
+.welcome {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+  align-items: center;
+  padding: 1.75rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.5rem;
+  background: var(--meadow-mist);
+}
+
+.welcome > :not(img) {
+  grid-column: 1;
+}
+
+.welcome > p:first-of-type {
+  font-size: 1.25rem;
+}
+
+.welcome > img {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: 100%;
+  border-radius: 0.35rem;
+}
+
+.highlights, .community-layout, .about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.highlights > section, .community-layout > section, .nursery-info, .contact-section {
+  padding: 1.5rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.4rem;
+}
+
+.highlights > section:first-child {
+  background: var(--sunlit-petal);
+}
+
+.highlights > section:last-child, .community-layout > section {
+  background: var(--sky-bloom);
+}
+
+.highlights ul, .community-layout ul {
+  padding-left: 1.25rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.category-grid > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.category-grid article, .product-card {
+  padding: 1rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.4rem;
+  background: var(--cloudy-gray);
+}
+
+.category-grid article img, .product-card img, .nursery-info img, .community-layout img {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-radius: 0.25rem;
+}
+
+.gallery-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gallery-intro p {
+  margin: 0;
+}
+
+.product-table {
+  width: calc(100% + 1.5rem);
+  margin: 0 -0.75rem;
+  border-spacing: 0.75rem;
+  table-layout: fixed;
+}
+
+.product-table caption {
+  margin-bottom: 0.25rem;
+  text-align: left;
+  padding-inline: 0.75rem;
+}
+
+.product-table td {
+  vertical-align: top;
+  padding: 0;
+}
+
+.product-card h2 {
+  font-size: 1.5625rem;
+}
+
+.product-card button {
+  width: 100%;
+}
+
+.product-card p {
+  min-height: 3rem;
+}
+
+.nursery-info {
+  background: var(--meadow-mist);
+}
+
+.nursery-info section + section {
+  margin-top: 1.75rem;
+}
+
+dt, label {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.8rem;
+}
+
+.contact-section {
+  background: var(--cloudy-gray);
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.25rem;
+}
+
+legend {
+  padding-inline: 0.35rem;
+  font-weight: 700;
+}
+
+input, select, textarea {
+  width: 100%;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem;
+  border: 1px solid var(--canopy-green);
+  border-radius: 0.2rem;
+  background: var(--cloudy-gray);
+}
+
+textarea {
+  resize: vertical;
+}
+
+select {
+  appearance: none;
+  padding-right: 2.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2300231C' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
+
+.community-layout > .community-intro {
+  grid-column: 1 / -1;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.site-footer {
+  margin-top: 1rem;
+  padding-block: 1.75rem;
+  border-top: 2px solid var(--canopy-green);
+  background: var(--sky-bloom);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.5rem;
+}
+
+.newsletter {
+  grid-row: 1 / 3;
+}
+
+.newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.newsletter label {
+  width: 100%;
+}
+
+.newsletter input {
+  width: auto;
+  flex: 1 1 12rem;
+}
+
+.social-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.social-links h2 {
+  font-size: 1rem;
+}
+
+.footer-name {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+dialog {
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 1.5rem;
+  border: 2px solid var(--canopy-green);
+  border-radius: 0.5rem;
+  background: var(--cloudy-gray);
+  color: var(--text-green);
+}
+
+dialog::backdrop {
+  background: rgb(0 35 28 / 55%);
+}
+
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.dialog-actions form {
+  margin: 0;
+}
+
+#cart-items {
+  padding-left: 1.25rem;
+}
+
+#cart-items li {
+  margin-bottom: 0.5rem;
+}
+
+.form-notice {
+  font-size: 1rem;
+}
+
+.saved-requests {
+  margin-top: 1.5rem;
+}
+
+.saved-requests summary {
+  min-height: 2.75rem;
+  padding: 0.6rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.saved-requests li {
+  margin-bottom: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.saved-requests li p {
+  margin: 0.3rem 0;
+}
+
+.status:empty {
+  display: none;
+}
+
+@media (max-width: 50rem) {
+  .site-header, main, .footer-content {
+    width: min(100% - 2rem, var(--page-width));
+  }
+
+  .site-header {
+    grid-template-columns: 1fr auto;
+  }
+
+  .brand {
+    font-size: 1.25rem;
+  }
+
+  .site-header nav {
+    grid-column: 1 / -1;
+  }
+
+  .menu-toggle:not([hidden]) {
+    display: inline-flex;
+  }
+
+  .site-header nav[data-collapsed="true"] {
+    display: none;
+  }
+
+  .welcome, .highlights, .about-layout, .community-layout, .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 1.25rem;
+  }
+
+  .welcome > img {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-grid article img {
+    max-width: 32rem;
+  }
+
+  .product-table {
+    width: 100%;
+    margin: 0;
+  }
+
+  .product-table tbody {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .product-table tr {
+    display: contents;
+  }
+
+  .product-table td {
+    display: block;
+  }
+
+  .product-card p {
+    min-height: 0;
+  }
+
+  .newsletter {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 32rem) {
+  .product-table tbody {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .brand {
+    font-size: 1rem;
+  }
+
+  .brand img {
+    width: 2.25rem;
+  }
+
+  .highlights > section, .community-layout > section, .nursery-info, .contact-section {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

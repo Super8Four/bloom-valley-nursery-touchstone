@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore nine featured trees, houseplants, and gardening supplies from Bloom Valley Nursery.">
+  <link rel="stylesheet" href="styles.css">
+  <title>Gallery | Bloom Valley Nursery</title>
+  <script src="app.js" defer></script>
+</head>
+<body class="page-gallery">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="" width="64" height="65">
+      Bloom Valley Nursery
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="primary-navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <h1 class="page-title">Gallery</h1>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="gallery-intro">
+    <p>Browse our featured trees, houseplants, and gardening supplies.</p>
+    <!-- The cart controls become active in Touchstone Task 3.1. -->
+    <p><button id="view-cart" type="button" aria-controls="cart-dialog" disabled>View Shopping Cart</button></p>
+
+    </div>
+
+    <table class="product-table">
+      <caption>Featured products in a three-by-three gallery</caption>
+      <tbody>
+        <tr id="trees">
+          <td>
+            <article class="product-card">
+              <h2 id="apple-tree-title">Apple tree</h2>
+              <img src="images/apple-tree.png" alt="Apple tree bearing fruit" width="250" height="141">
+              <p>A fruit tree for your outdoor planting project.</p>
+              <button class="add-to-cart" type="button" data-product-id="apple-tree" aria-describedby="apple-tree-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="birch-tree-title">Birch tree</h2>
+              <img src="images/birch-tree.png" alt="Birch trees with pale trunks and green leaves" width="250" height="141">
+              <p>A tree with distinctive bark for outdoor spaces.</p>
+              <button class="add-to-cart" type="button" data-product-id="birch-tree" aria-describedby="birch-tree-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="maple-tree-title">Maple tree</h2>
+              <img src="images/maple-tree.png" alt="Maple tree with colorful leaves" width="250" height="141">
+              <p>A tree known for its colorful seasonal foliage.</p>
+              <button class="add-to-cart" type="button" data-product-id="maple-tree" aria-describedby="maple-tree-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+        </tr>
+        <tr id="houseplants">
+          <td>
+            <article class="product-card">
+              <h2 id="aloe-vera-title">Aloe vera</h2>
+              <img src="images/aloe-vera.png" alt="Aloe vera plant with thick green leaves" width="250" height="141" loading="lazy">
+              <p>A succulent with thick, pointed leaves.</p>
+              <button class="add-to-cart" type="button" data-product-id="aloe-vera" aria-describedby="aloe-vera-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="spider-plant-title">Spider plant</h2>
+              <img src="images/spider-plant.png" alt="Spider plant with long, narrow leaves" width="250" height="141" loading="lazy">
+              <p>A houseplant with arching leaves.</p>
+              <button class="add-to-cart" type="button" data-product-id="spider-plant" aria-describedby="spider-plant-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="string-of-pearls-title">String of pearls</h2>
+              <img src="images/string-of-pearls.png" alt="String of pearls plant with trailing strands of round leaves" width="250" height="141" loading="lazy">
+              <p>A trailing succulent with bead-shaped leaves.</p>
+              <button class="add-to-cart" type="button" data-product-id="string-of-pearls" aria-describedby="string-of-pearls-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+        </tr>
+        <tr id="supplies">
+          <td>
+            <article class="product-card">
+              <h2 id="birdhouse-title">Birdhouse</h2>
+              <img src="images/birdhouse.png" alt="Birdhouse for an outdoor garden" width="250" height="141" loading="lazy">
+              <p>A nesting box for an outdoor garden space.</p>
+              <button class="add-to-cart" type="button" data-product-id="birdhouse" aria-describedby="birdhouse-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="potting-soil-title">Potting soil</h2>
+              <img src="images/potting-soil.png" alt="Potting soil for container planting" width="250" height="141" loading="lazy">
+              <p>Soil for planting and repotting containers.</p>
+              <button class="add-to-cart" type="button" data-product-id="potting-soil" aria-describedby="potting-soil-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+          <td>
+            <article class="product-card">
+              <h2 id="watering-can-title">Watering can</h2>
+              <img src="images/watering-can.png" alt="Watering can for watering plants" width="250" height="141" loading="lazy">
+              <p>A watering tool for indoor and outdoor plants.</p>
+              <button class="add-to-cart" type="button" data-product-id="watering-can" aria-describedby="watering-can-title" disabled>Add to Cart</button>
+            </article>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section id="cart-dialog" aria-labelledby="cart-title">
+      <h2 id="cart-title">Shopping Cart</h2>
+      <ul id="cart-items"></ul>
+      <button id="clear-cart" type="button" disabled>Clear Cart</button>
+      <button id="process-order" type="button" disabled>Process Order</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Newsletter</h2>
+      <p>Sign up for nursery news and seasonal updates.</p>
+      <form id="newsletter-form" action="#" method="post">
+        <label for="newsletter-email">Email address</label>
+        <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <!-- Subscription handling is added in Touchstone Task 3.1. -->
+        <button type="submit" disabled>Subscribe</button>
+      </form>
+    </section>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <section class="social-links" aria-labelledby="social-title">
+      <h2 id="social-title">Social media</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/">Visit Facebook</a></li>
+        <li><a href="https://www.instagram.com/">Visit Instagram</a></li>
+      </ul>
+      <p>Nursery profile links will be added when available.</p>
+    </section>
+    <p class="footer-name">Bloom Valley Nursery</p>
+    </div>
+  </footer>
+</body>
+</html>

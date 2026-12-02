@@ -18,6 +18,7 @@ Course stages
 
 coursework/tt2.1 contains the original HTML-only checkpoint.
 coursework/tt2.2 contains the styled CSS checkpoint before JavaScript.
+coursework/tt3.1 contains the simple alert() checkpoint for JavaScript.
 The root contains the final HTML, CSS, JavaScript, and web storage version.
 The checkpoint buttons become functional in the final root version.
 
@@ -36,6 +37,20 @@ Manual Edge checks on December 2, 2026 covered signup validation, cart
 quantities, reload persistence, populated and empty clear/process actions,
 required contact fields, saved contact requests, browser storage, and the
 mobile menu. The Word reports contain the screenshot evidence and results.
+The Task 3.1 event handlers passed code-level checks on all four pages.
+Native alert screenshots for that checkpoint remain unavailable after browser
+control stopped at URL verification; the task report records that limit.
+
+Project links
+
+Live website:
+https://super8four.github.io/bloom-valley-nursery-touchstone/
+
+Course versions and full-size wireframes:
+https://super8four.github.io/bloom-valley-nursery-touchstone/coursework/
+
+Editable Figma design:
+https://www.figma.com/design/3Y8dl3cBVTyKgHvz3tt2rm/Bloom-Valley-Nursery-TT1-Wireframes
 
 Client assets
 

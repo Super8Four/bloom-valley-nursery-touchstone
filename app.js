@@ -54,7 +54,9 @@ if (cartDialog) {
   const viewCartButton = document.querySelector("#view-cart");
   let cart = [];
 
-  try {
+  function readCart() {
+    cart = [];
+    try {
     const stored = JSON.parse(sessionStorage.getItem(CART_KEY) || "[]");
     const valid = Array.isArray(stored) && stored.length <= productNames.size &&
       stored.every((item) => item && productNames.has(item.id) &&
@@ -62,10 +64,13 @@ if (cartDialog) {
     if (!valid || new Set(stored.map((item) => item.id)).size !== stored.length) {
       throw new Error("Invalid cart data");
     }
-    cart = stored;
-  } catch {
-    cartNotice.textContent = "Saved cart data could not be read. Use Clear Cart to reset it.";
+      cart = stored;
+      cartNotice.textContent = "";
+    } catch {
+      cartNotice.textContent = "Saved cart data could not be read. Use Clear Cart to reset it.";
+    }
   }
+  readCart();
 
   function renderCart() {
     cartItems.replaceChildren();
@@ -116,6 +121,7 @@ if (cartDialog) {
 
   viewCartButton.disabled = false;
   viewCartButton.addEventListener("click", () => {
+    readCart();
     renderCart();
     cartDialog.showModal();
   });

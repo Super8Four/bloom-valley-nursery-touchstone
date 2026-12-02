@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse plants, trees, and gardening supplies from Bloom Valley Nursery, a local, family-owned nursery.">
+  <link rel="stylesheet" href="styles.css">
+  <title>Home | Bloom Valley Nursery</title>
+  <script src="app.js" defer></script>
+</head>
+<body class="page-index">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="" width="64" height="65">
+      Bloom Valley Nursery
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="primary-navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <h1 class="page-title">Home</h1>
+  </header>
+
+  <main class="home-layout" id="main-content" tabindex="-1">
+    <section class="welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">A family-owned plant nursery</h2>
+      <p>Bloom Valley Nursery brings plants, trees, and gardening supplies to local gardeners and homeowners. Explore our selection for your home and garden.</p>
+      <p><a class="button-link" href="gallery.html">Browse the Gallery</a></p>
+      <img src="images/maple-tree.png" alt="Maple tree with colorful leaves" width="300" height="169">
+    </section>
+
+    <div class="highlights">
+    <section aria-labelledby="promotions-title">
+      <h2 id="promotions-title">Seasonal promotions</h2>
+      <p>Planning your next planting project? Ask about current promotions and seasonal plant availability before your visit.</p>
+      <p><a href="about.html#contact-form">Ask about current offers</a></p>
+    </section>
+
+    <section aria-labelledby="perks-title">
+      <h2 id="perks-title">Shopping perks</h2>
+      <ul>
+        <li>Browse trees, houseplants, and gardening supplies in one gallery.</li>
+        <li>Send a custom order request with the items and quantities you need.</li>
+        <li>Check business hours before visiting the nursery.</li>
+      </ul>
+    </section>
+
+    </div>
+
+    <section class="category-grid" aria-labelledby="categories-title">
+      <h2 id="categories-title">Shop by category</h2>
+      <article>
+        <h3>Trees</h3>
+        <img src="images/apple-tree.png" alt="Apple tree bearing fruit" width="200" height="112" loading="lazy">
+        <p>Explore apple, birch, and maple trees for outdoor planting.</p>
+        <p><a href="gallery.html#trees">Browse trees</a></p>
+      </article>
+      <article>
+        <h3>Houseplants</h3>
+        <img src="images/aloe-vera.png" alt="Aloe vera plant with thick green leaves" width="200" height="112" loading="lazy">
+        <p>Find aloe vera, spider plants, and string of pearls.</p>
+        <p><a href="gallery.html#houseplants">Browse houseplants</a></p>
+      </article>
+      <article>
+        <h3>Gardening supplies</h3>
+        <img src="images/watering-can.png" alt="Watering can for watering plants" width="200" height="112" loading="lazy">
+        <p>Browse potting soil, watering cans, and birdhouses.</p>
+        <p><a href="gallery.html#supplies">Browse gardening supplies</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Newsletter</h2>
+      <p>Sign up for nursery news and seasonal updates.</p>
+      <form id="newsletter-form" action="#" method="post">
+        <label for="newsletter-email">Email address</label>
+        <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <!-- Subscription handling is added in Touchstone Task 3.1. -->
+        <button type="submit" disabled>Subscribe</button>
+      </form>
+    </section>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <section class="social-links" aria-labelledby="social-title">
+      <h2 id="social-title">Social media</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/">Visit Facebook</a></li>
+        <li><a href="https://www.instagram.com/">Visit Instagram</a></li>
+      </ul>
+      <p>Nursery profile links will be added when available.</p>
+    </section>
+    <p class="footer-name">Bloom Valley Nursery</p>
+    </div>
+  </footer>
+</body>
+</html>
