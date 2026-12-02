@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Bloom Valley Nursery, check business hours, and prepare a feedback or custom order request.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <title>About Us | Bloom Valley Nursery</title>
+</head>
+<body class="page-about">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="" width="64" height="65">
+      Bloom Valley Nursery
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="primary-navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <h1 class="page-title">About Us</h1>
+  </header>
+
+  <main class="about-layout" id="main-content" tabindex="-1">
+    <div class="nursery-info">
+    <section aria-labelledby="nursery-title">
+      <h2 id="nursery-title">About the nursery</h2>
+      <img src="images/birch-tree.png" alt="Birch trees with pale trunks and green leaves" width="300" height="169">
+      <p>Bloom Valley Nursery is a local, family-owned business offering plants, trees, and gardening supplies. We serve gardening enthusiasts and homeowners who want to grow and care for their own green spaces.</p>
+      <p>Our nursery values sustainability and creativity. We want to help our community explore gardening and choose plants for their homes and outdoor spaces.</p>
+    </section>
+
+    <section aria-labelledby="hours-title">
+      <h2 id="hours-title">Business hours</h2>
+      <dl>
+        <dt>Monday through Friday</dt>
+        <dd>9 a.m. to 6 p.m.</dd>
+        <dt>Saturday and Sunday</dt>
+        <dd>10 a.m. to 5 p.m.</dd>
+      </dl>
+    </section>
+
+    </div>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Feedback and custom orders</h2>
+      <p id="contact-help">For a custom order, include the plants or supplies you need and the quantity of each item. Fields marked required need a response.</p>
+      <p class="form-notice">Requests are saved on this device for this course demonstration. You can review or delete them below.</p>
+      <form id="contact-form" action="#" method="post" aria-describedby="contact-help">
+        <fieldset>
+          <legend>Contact details</legend>
+          <p>
+            <label for="customer-name">Name (required)</label><br>
+            <input id="customer-name" name="customerName" type="text" autocomplete="name" maxlength="100" required>
+          </p>
+          <p>
+            <label for="customer-email">Email address (required)</label><br>
+            <input id="customer-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          </p>
+          <p>
+            <label for="customer-phone">Phone number (optional)</label><br>
+            <input id="customer-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Your request</legend>
+          <p>
+            <label for="request-type">Request type (required)</label><br>
+            <select id="request-type" name="requestType" required>
+              <option value="">Choose a request type</option>
+              <option value="feedback">Feedback</option>
+              <option value="custom-order">Custom order</option>
+              <option value="product-question">Product question</option>
+              <option value="community-question">Community question</option>
+            </select>
+          </p>
+          <p>
+            <label for="customer-message">Message (required)</label><br>
+            <textarea id="customer-message" name="message" rows="6" cols="40" maxlength="2000" required></textarea>
+          </p>
+        </fieldset>
+        <p><button id="submit-request" type="submit" disabled>Submit request</button></p>
+      </form>
+      <p class="status" id="form-status" role="status"></p>
+      <details class="saved-requests">
+        <summary>Saved requests on this device (<span id="saved-request-count">0</span>)</summary>
+        <ul id="saved-request-list"></ul>
+        <button id="delete-requests" type="button">Delete saved requests</button>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Newsletter</h2>
+      <p>Sign up for nursery news and seasonal updates.</p>
+      <form id="newsletter-form" action="#" method="post">
+        <label for="newsletter-email">Email address</label>
+        <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <button type="submit" disabled>Subscribe</button>
+      </form>
+    </section>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+        <li><a href="community.html">Community</a></li>
+      </ul>
+    </nav>
+    <section class="social-links" aria-labelledby="social-title">
+      <h2 id="social-title">Social media</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/">Visit Facebook</a></li>
+        <li><a href="https://www.instagram.com/">Visit Instagram</a></li>
+      </ul>
+      <p>Nursery profile links will be added when available.</p>
+    </section>
+    <p class="footer-name">Bloom Valley Nursery</p>
+    </div>
+  </footer>
+  <dialog id="feedback-dialog" aria-labelledby="feedback-title">
+    <h2 id="feedback-title">Nursery update</h2>
+    <p id="feedback-message"></p>
+    <form method="dialog">
+      <button type="submit">OK</button>
+    </form>
+  </dialog>
+</body>
+</html>
